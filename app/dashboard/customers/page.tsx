@@ -1,3 +1,8 @@
+import { Metadata } from 'next';
+const metadata: Metadata = {
+    title: 'Customers',
+};
+
 export default function Page() {
-    return <p>Invoices Page</p>;
+    return <p>Customers Page</p>;
 }
