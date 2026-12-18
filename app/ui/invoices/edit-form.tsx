@@ -16,7 +16,7 @@ export default function EditInvoiceForm({ invoice, customers }: { invoice: Invoi
     const [state, formAction] = useActionState(updateInvoiceWithId, initialState);
 
     return (
-        <form action={updateInvoiceWithId}>
+        <form action={formAction}>
             <div className="rounded-md bg-gray-50 p-4 md:p-6">
                 <div className="mb-4">
                     <label
